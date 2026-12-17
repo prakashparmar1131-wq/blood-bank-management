@@ -35,7 +35,7 @@ Same panel without: Staff Accounts, Blood Centres, Fund Donations, Messages and 
 
 | Role | Login (e-mail) | Password |
 |---|---|---|
-| **Admin** | `nd@gmail.com` | `` |
+| **Admin** | `nd@gmail.com` | set in the code before first run
 | Staff | created by admin in *Staff Accounts* | set by admin |
 
 The admin account is created **automatically** (password stored as a hash) the first time any page is opened after the database is imported. No extra install file is needed.
